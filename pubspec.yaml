@@ -1,0 +1,25 @@
+name: smart_companion
+description: Companion app that pushes notifications, media, battery and call info to the ESP8266 Smart Dashboard.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  notification_listener_service: ^0.3.4
+  battery_plus: ^6.0.1
+  phone_state: ^3.1.0
+  network_info_plus: ^5.0.3
+  flutter_background_service: ^5.0.10
+  shared_preferences: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
